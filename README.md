@@ -1,5 +1,7 @@
 # HideRole — Among Us (MelonLoader)
 
+💬 Join my Discord server for leaks and news about my projects: https://discord.gg/9QCUsCKyFf
+
 Client-only, purely visual mod that hides your role from your own screen so people sitting next to you can't see it.
 
 ## What it hides
